@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Два учебных резюме: Аян Садыков и Алия Нурланова.">
+  <title>Два резюме — Главная</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-content">
+    <a href="index.html" class="logo" aria-label="На главную">portfolio<span>.</span></a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="index.html" class="current" aria-current="page">Главная</a>
+      <a href="ayan.html">Аян</a>
+      <a href="aliya.html">Алия</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow hero-eyebrow"><span class="small-dot"></span> НАШ УЧЕБНЫЙ ПРОЕКТ</p>
+      <h1>Два человека.<br><span>Две истории.</span></h1>
+      <p class="hero-description">Знакомьтесь: начинающий разработчик и дизайнер. У каждого — свои интересы, навыки и цели. Выберите человека, чтобы прочитать его резюме.</p>
+      <a href="#profiles" class="button button-light">Посмотреть резюме <span aria-hidden="true">↗</span></a>
+      <div class="hero-decoration" aria-hidden="true">02<span>/02</span></div>
+    </div>
+  </section>
+  <section id="profiles" class="profiles-section container" aria-labelledby="profiles-title">
+    <div class="section-title-line">
+      <div><p class="eyebrow">ЗНАКОМСТВО</p><h2 id="profiles-title">Выберите профиль</h2></div>
+      <p class="section-helper">Нажмите на фото или имя</p>
+    </div>
+    <div class="profile-grid">
+      <article class="profile-card">
+        <a href="ayan.html" class="photo-link" aria-label="Открыть резюме: Аян Садыков">
+          <img src="images/ayan.jpg" width="520" height="520" alt="Портрет Аян Садыков" loading="eager">
+          <span class="photo-arrow" aria-hidden="true">↗</span>
+        </a>
+        <div class="profile-info">
+          <p class="eyebrow">WEB / FRONT-END</p>
+          <h3><a href="ayan.html">Аян Садыков</a></h3>
+          <p>Создаю понятные веб-страницы и продолжаю учиться.</p>
+          <a class="profile-action" href="ayan.html">Открыть резюме <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="profile-card">
+        <a href="aliya.html" class="photo-link" aria-label="Открыть резюме: Алия Нурланова">
+          <img src="images/aliya.jpg" width="520" height="520" alt="Портрет Алия Нурланова" loading="eager">
+          <span class="photo-arrow" aria-hidden="true">↗</span>
+        </a>
+        <div class="profile-info">
+          <p class="eyebrow">DESIGN / UI-UX</p>
+          <h3><a href="aliya.html">Алия Нурланова</a></h3>
+          <p>Делаю цифровые интерфейсы простыми и удобными.</p>
+          <a class="profile-action" href="aliya.html">Открыть резюме <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>Учебный проект • HTML + CSS • 2026</p>
+    <p>Персонажи, биографии и портреты вымышлены.</p>
+  </div>
+</footer>
+</body>
+</html>

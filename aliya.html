@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Резюме Алия Нурланова — образование, навыки, хобби и форма связи.">
+  <title>Резюме — Алия Нурланова</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="resume-body accent-aliya">
+<header class="site-header">
+  <div class="container header-content">
+    <a href="index.html" class="logo" aria-label="На главную">portfolio<span>.</span></a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="ayan.html">Аян</a>
+      <a href="aliya.html" class="current" aria-current="page">Алия</a>
+    </nav>
+  </div>
+</header>
+<main class="container resume-container">
+  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+    <a href="index.html">← Вернуться к резюме</a><span aria-hidden="true">/</span><span>Алия Нурланова</span>
+  </nav>
+
+  <section class="resume-hero" aria-labelledby="resume-title">
+    <div class="resume-hero-text">
+      <p class="eyebrow"><span class="small-dot"></span> DESIGN / UI-UX</p>
+      <h1 id="resume-title">Алия Нурланова</h1>
+      <p class="job-title">UI/UX-дизайнер</p>
+      <p class="resume-hero-description">Делаю цифровые интерфейсы простыми и удобными.</p>
+      <a class="button button-primary" href="#contact-form">Связаться <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure class="resume-photo">
+      <img src="images/aliya.jpg" width="520" height="520" alt="Портрет Алия Нурланова">
+      <figcaption>Портрет создан для учебного проекта</figcaption>
+    </figure>
+  </section>
+
+  <div class="resume-grid">
+    <div class="main-column">
+      <section class="panel" aria-labelledby="about-heading">
+        <div class="section-header"><span>01</span><h2 id="about-heading">О себе</h2></div>
+          <p>Я начинающий UI/UX-дизайнер. Мне интересно придумывать понятные и эстетичные интерфейсы для веб-сайтов и мобильных приложений.</p>
+          <p>Изучаю HTML и CSS, чтобы лучше понимать, как мои макеты превращаются в работающие страницы. Люблю исследовать потребности пользователей и искать простые решения.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="skills-heading">
+        <div class="section-header"><span>02</span><h2 id="skills-heading">Навыки</h2></div>
+        <ul class="check-list">
+            <li>Figma: макеты и прототипы</li>
+            <li>Основы HTML и CSS</li>
+            <li>Типографика и цветовые сочетания</li>
+            <li>Коммуникация и внимание к деталям</li>
+        </ul>
+      </section>
+
+      <section class="panel" aria-labelledby="education-heading">
+        <div class="section-header"><span>03</span><h2 id="education-heading">Образование и проекты</h2></div>
+        <div class="table-wrapper">
+          <table>
+            <caption>Учёба и учебные проекты</caption>
+            <thead><tr><th scope="col">Период</th><th scope="col">Место / проект</th><th scope="col">Описание</th></tr></thead>
+            <tbody>
+              <tr><td>2024–2028</td><td>Университет</td><td>Специальность «Дизайн»</td></tr>
+              <tr><td>2025</td><td>Макет книжного магазина</td><td>Учебный прототип в Figma</td></tr>
+              <tr><td>2026</td><td>Практика по веб-дизайну</td><td>Создание страниц на HTML и CSS</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="contact-form" aria-labelledby="form-heading">
+        <div class="section-header"><span>04</span><h2 id="form-heading">Форма связи</h2></div>
+        <p>Оставьте сообщение через форму — откроется почтовое приложение с подготовленным письмом.</p>
+        <form class="contact-form" action="mailto:aliya.nurlanova@example.com" method="post" enctype="text/plain">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="sender-name">Ваше имя <span aria-hidden="true">*</span></label>
+              <input type="text" id="sender-name" name="Имя" placeholder="Введите имя" autocomplete="name" minlength="2" required>
+            </div>
+            <div class="form-field">
+              <label for="sender-email">Ваш email <span aria-hidden="true">*</span></label>
+              <input type="email" id="sender-email" name="Email" placeholder="name@example.com" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="topic">Тема сообщения</label>
+            <select id="topic" name="Тема">
+              <option value="Учебный проект">Учебный проект</option>
+              <option value="Стажировка">Стажировка</option>
+              <option value="Сотрудничество">Сотрудничество</option>
+              <option value="Другое">Другое</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="sender-message">Сообщение <span aria-hidden="true">*</span></label>
+            <textarea id="sender-message" name="Сообщение" rows="5" placeholder="Напишите сообщение..." minlength="10" required></textarea>
+          </div>
+          <button type="submit" class="button button-primary">Подготовить письмо <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Это учебный пример без сервера: кнопка открывает почтовую программу, а не отправляет данные автоматически. Адрес на домене example.com вымышленный. Для настоящей отправки нужен реальный адрес и настроенный почтовый клиент.</p>
+        </form>
+      </section>
+    </div>
+
+    <aside class="side-column" aria-label="Дополнительная информация">
+      <section class="sidebar-panel" aria-labelledby="details-heading">
+        <h2 id="details-heading">Контакты</h2>
+        <div class="detail"><span>Город</span><strong>Алматы, Казахстан</strong></div>
+        <div class="detail"><span>Электронная почта</span><a href="mailto:aliya.nurlanova@example.com">aliya.nurlanova@example.com</a></div>
+      </section>
+      <section class="sidebar-panel" aria-labelledby="goals-heading">
+        <h2 id="goals-heading">Цели</h2>
+        <ol class="number-list">
+            <li>Создать портфолио из нескольких кейсов.</li>
+            <li>Улучшить навыки прототипирования.</li>
+            <li>Научиться адаптивной вёрстке.</li>
+        </ol>
+      </section>
+      <section class="sidebar-panel" aria-labelledby="hobbies-heading">
+        <h2 id="hobbies-heading">Хобби</h2>
+        <ul class="hobby-list">
+            <li>Рисование</li>
+            <li>Фотография</li>
+            <li>Чтение</li>
+        </ul>
+      </section>
+      <div class="more-profile">
+        <p>Хотите посмотреть другое резюме?</p>
+        <a href="ayan.html">Профиль: Аян <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+  </div>
+  <div class="back-link-bottom"><a href="index.html">← Вернуться на главную</a></div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>Учебный проект • HTML + CSS • 2026</p>
+    <p>Персонажи, биографии и портреты вымышлены.</p>
+  </div>
+</footer>
+</body>
+</html>
