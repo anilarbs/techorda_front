@@ -1,4 +1,10 @@
-/* Общие стили: один CSS-файл для всех трёх страниц */
+/*
+  Общий внешний CSS-файл для index.html, ayan.html и aliya.html.
+  В этой работе используются три способа выбора элементов:
+  1) по тегу: body, img, h1, table;
+  2) по классу: .profile-card, .contact-form, .skill-featured;
+  3) по id: #profiles, #resume-title, #contact-form, #sender-message.
+*/
 :root {
   --background: #f7f8fc;
   --surface: #ffffff;
@@ -13,6 +19,7 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+/* Пример селектора по тегу: задаём стиль всем элементам body */
 body {
   margin: 0;
   background: var(--background);
@@ -39,6 +46,7 @@ h1,h2,h3 { line-height: 1.15; letter-spacing: -0.035em; }
 .site-nav a { padding: 9px 15px; color: #58627a; text-decoration: none; border-radius: 10px; font-size: 14px; font-weight: 650; }
 .site-nav a:hover, .site-nav a.current { background: #eaf0ff; color: var(--primary-dark); }
 
+/* Селекторы по классам: один класс можно использовать для многих элементов */
 /* Главная страница */
 .hero { background: radial-gradient(circle at 85% 25%, #263c75 0, transparent 32%), linear-gradient(125deg,#101d38,#172952 70%,#1b2c55); color: #fff; position: relative; overflow: hidden; }
 .hero-inner { min-height: 470px; padding-top: 85px; padding-bottom: 75px; position: relative; }
@@ -129,6 +137,18 @@ table caption { text-align: left; color: var(--muted); font-size: 12px; padding-
 .back-link-bottom a { text-decoration: none; font-weight: 750; color: var(--primary-dark); }
 .back-link-bottom a:hover { text-decoration: underline; }
 
+/* Выделение одного пункта списка при помощи класса */
+.check-list .skill-featured {
+  background: #edf3ff;
+  border-left: 3px solid var(--primary);
+  border-radius: 8px;
+  padding-left: 35px;
+}
+
+.accent-aliya .check-list .skill-featured {
+  background: #fff1f8;
+}
+
 /* Форма обратной связи */
 .contact-form { margin-top: 20px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
@@ -143,6 +163,30 @@ table caption { text-align: left; color: var(--muted); font-size: 12px; padding-
 .form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: var(--primary); }
 .form-field textarea { resize: vertical; min-height: 115px; }
 .form-note { color: #788298 !important; font-size: 12px !important; margin-top: 13px; line-height: 1.55 !important; }
+
+/*
+  Селекторы по id (#): относятся к элементам с конкретным id.
+  Эти id используются в HTML для навигации и для оформления.
+*/
+#profiles {
+  border-top: 3px solid #dfe7ff;
+  scroll-margin-top: 20px;
+}
+
+#resume-title {
+  display: inline-block;
+  border-bottom: 4px solid var(--primary);
+  padding-bottom: 11px;
+}
+
+#contact-form {
+  border-top: 4px solid var(--primary);
+  scroll-margin-top: 24px;
+}
+
+#sender-message {
+  min-height: 150px;
+}
 
 /* Адаптация для телефона */
 @media (max-width: 860px) {
