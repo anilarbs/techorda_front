@@ -3,141 +3,243 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Резюме Аян Садыков — образование, навыки, хобби и форма связи.">
-  <title>Резюме — Аян Садыков</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Учебное резюме Аяна Садыкова на Bootstrap: навыки, образование и контакты.">
+  <title>Резюме — Аян Садыков | Bootstrap</title>
+  <!-- Bootstrap из презентации Smart Castle -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous">
+  <!-- Свои стили подключаются после Bootstrap -->
+  <link rel="stylesheet" href="bootstrap-resume.css">
 </head>
-<body class="resume-body">
-<header class="site-header">
-  <div class="container header-content">
-    <a href="index.html" class="logo" aria-label="На главную">portfolio<span>.</span></a>
-    <nav class="site-nav" aria-label="Основная навигация">
-      <a href="index.html">Главная</a>
-      <a href="ayan.html" class="current" aria-current="page">Аян</a>
-      <a href="aliya.html">Алия</a>
-    </nav>
-  </div>
-</header>
-<main class="container resume-container">
-  <nav class="breadcrumbs" aria-label="Навигационная цепочка">
-    <a href="index.html">← Вернуться к резюме</a><span aria-hidden="true">/</span><span>Аян Садыков</span>
-  </nav>
-
-  <section class="resume-hero" aria-labelledby="resume-title">
-    <div class="resume-hero-text">
-      <p class="eyebrow"><span class="small-dot"></span> WEB / FRONT-END</p>
-      <h1 id="resume-title">Аян Садыков</h1>
-      <p class="job-title">Front-End разработчик</p>
-      <p class="resume-hero-description">Создаю понятные веб-страницы и продолжаю учиться.</p>
-      <a class="button button-primary" href="#contact-form">Связаться <span aria-hidden="true">↗</span></a>
-    </div>
-    <figure class="resume-photo">
-      <img src="images/ayan.jpg" width="520" height="520" alt="Портрет Аян Садыков">
-      <figcaption>Портрет создан для учебного проекта</figcaption>
-    </figure>
-  </section>
-
-  <div class="resume-grid">
-    <div class="main-column">
-      <section class="panel" aria-labelledby="about-heading">
-        <div class="section-header"><span>01</span><h2 id="about-heading">О себе</h2></div>
-          <p>Я начинающий Front-End разработчик. Изучаю HTML и CSS и хочу научиться разрабатывать удобные, красивые и доступные сайты.</p>
-          <p>Люблю решать задачи, замечать детали и разбираться, как устроены веб-технологии. Стараюсь выполнять учебные проекты аккуратно и вовремя.</p>
-      </section>
-
-      <section class="panel" aria-labelledby="skills-heading">
-        <div class="section-header"><span>02</span><h2 id="skills-heading">Навыки</h2></div>
-        <ul class="check-list">
-            <li class="skill-featured">HTML: заголовки, текст, списки и таблицы</li>
-            <li>CSS: селекторы, цвета, отступы и Flexbox</li>
-            <li>VS Code, Live Server и Chrome DevTools</li>
-            <li>Внимательность и работа в команде</li>
-        </ul>
-      </section>
-
-      <section class="panel" aria-labelledby="education-heading">
-        <div class="section-header"><span>03</span><h2 id="education-heading">Образование и проекты</h2></div>
-        <div class="table-wrapper">
-          <table>
-            <caption>Учёба и учебные проекты</caption>
-            <thead><tr><th scope="col">Период</th><th scope="col">Место / проект</th><th scope="col">Описание</th></tr></thead>
-            <tbody>
-              <tr><td>2023–2027</td><td>Университет</td><td>Информационные технологии</td></tr>
-              <tr><td>2026</td><td>Курс Front-End</td><td>HTML, CSS и основы веб-разработки</td></tr>
-              <tr><td>2026</td><td>Проект «Моё резюме»</td><td>Три связанные HTML-страницы</td></tr>
-            </tbody>
-          </table>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Главная навигация">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html" aria-label="Portfolio — главная">portfolio<span class="brand-dot">.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#resumeMenu" aria-controls="resumeMenu"
+                aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="resumeMenu">
+          <ul class="navbar-nav ms-auto gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="ayan.html">Аян</a></li>
+            <li class="nav-item"><a class="nav-link" href="aliya.html">Алия</a></li>
+          </ul>
         </div>
-      </section>
+      </div>
+    </nav>
+  </header>
 
-      <section class="panel" id="contact-form" aria-labelledby="form-heading">
-        <div class="section-header"><span>04</span><h2 id="form-heading">Форма связи</h2></div>
-        <p>Оставьте сообщение через форму — откроется почтовое приложение с подготовленным письмом.</p>
-        <form class="contact-form" action="mailto:ayan.sadykov@example.com" method="post" enctype="text/plain">
-          <div class="form-row">
-            <div class="form-field">
-              <label for="sender-name">Ваше имя <span aria-hidden="true">*</span></label>
-              <input type="text" id="sender-name" name="Имя" placeholder="Введите имя" autocomplete="name" minlength="2" required>
+  <main class="container py-4 py-lg-5">
+    <nav aria-label="Навигационная цепочка" class="mb-4">
+      <ol class="breadcrumb mb-0 small">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Резюме Аяна</li>
+      </ol>
+    </nav>
+
+    <!-- Адаптивная сетка: телефон 12/12; от md — 7/12 + 5/12 -->
+    <section class="hero-card mb-4 mb-lg-5" aria-labelledby="resume-title">
+      <div class="row g-0 align-items-center">
+        <div class="col-12 col-md-7 p-4 p-sm-5 p-lg-5">
+          <span class="badge rounded-pill text-bg-light text-primary-emphasis border mb-3 px-3 py-2">WEB / FRONT-END</span>
+          <p class="hero-kicker mb-2">Привет, меня зовут</p>
+          <h1 id="resume-title" class="display-5 fw-bold mb-3">Аян Садыков<span class="hero-period">.</span></h1>
+          <p class="fs-5 hero-role mb-3">Начинающий Front-End разработчик</p>
+          <p class="hero-description mb-4">Создаю понятные веб-страницы, изучаю интерфейсы и превращаю идеи в аккуратные сайты.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#contact-form" class="btn btn-light btn-lg px-4">Связаться со мной</a>
+            <a href="#skills" class="btn btn-outline-light btn-lg px-4">Мои навыки</a>
+          </div>
+        </div>
+        <div class="col-12 col-md-5 portrait-column">
+          <figure class="mb-0 portrait-wrap">
+            <img src="images/ayan.jpg" alt="Портрет Аяна Садыкова" class="img-fluid w-100 hero-portrait" width="520" height="520">
+            <figcaption class="portrait-caption">Вымышленный персонаж для учебного проекта</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контент и боковая колонка: col-lg-8 + col-lg-4 -->
+    <div class="row g-4 align-items-start">
+      <div class="col-12 col-lg-8">
+        <section class="card content-card shadow-sm mb-4" aria-labelledby="about-title">
+          <div class="card-body p-4 p-md-5">
+            <p class="section-index mb-2">01 / ЗНАКОМСТВО</p>
+            <h2 id="about-title" class="h3 fw-bold mb-3">О себе</h2>
+            <p>Я начинающий Front-End разработчик. Изучаю HTML и CSS, учусь работать с Bootstrap и хочу создавать удобные, красивые и доступные сайты.</p>
+            <p class="mb-0">Люблю разбираться в веб-технологиях, решать задачи и внимательно работать с деталями. Выполняю учебные проекты и постепенно собираю портфолио.</p>
+          </div>
+        </section>
+
+        <section id="skills" class="mb-4" aria-labelledby="skills-title">
+          <div class="section-heading d-flex align-items-end justify-content-between gap-3 mb-3">
+            <div>
+              <p class="section-index mb-1">02 / НАВЫКИ</p>
+              <h2 id="skills-title" class="h3 fw-bold mb-0">Что я изучаю</h2>
             </div>
-            <div class="form-field">
-              <label for="sender-email">Ваш email <span aria-hidden="true">*</span></label>
-              <input type="email" id="sender-email" name="Email" placeholder="name@example.com" autocomplete="email" required>
+            <span class="badge rounded-pill text-bg-primary">3 направления</span>
+          </div>
+          <!-- Телефон: 1 колонка, планшет: 2, ноутбук: 3 -->
+          <div class="row g-3">
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card skill-card h-100 shadow-sm">
+                <div class="card-body p-4">
+                  <span class="skill-number">01</span>
+                  <h3 class="h5 card-title fw-bold mt-3">HTML</h3>
+                  <p class="card-text text-secondary small mb-3">Структура страницы, семантические теги, таблицы и формы.</p>
+                  <span class="badge skill-badge">Разметка</span>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card skill-card h-100 shadow-sm">
+                <div class="card-body p-4">
+                  <span class="skill-number">02</span>
+                  <h3 class="h5 card-title fw-bold mt-3">CSS + Bootstrap</h3>
+                  <p class="card-text text-secondary small mb-3">Селекторы, отступы, адаптивная сетка и компоненты.</p>
+                  <span class="badge skill-badge">Стили</span>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="card skill-card h-100 shadow-sm">
+                <div class="card-body p-4">
+                  <span class="skill-number">03</span>
+                  <h3 class="h5 card-title fw-bold mt-3">Инструменты</h3>
+                  <p class="card-text text-secondary small mb-3">VS Code, Git, GitHub, Live Server и DevTools.</p>
+                  <span class="badge skill-badge">Практика</span>
+                </div>
+              </article>
             </div>
           </div>
-          <div class="form-field">
-            <label for="topic">Тема сообщения</label>
-            <select id="topic" name="Тема">
-              <option value="Учебный проект">Учебный проект</option>
-              <option value="Стажировка">Стажировка</option>
-              <option value="Сотрудничество">Сотрудничество</option>
-              <option value="Другое">Другое</option>
-            </select>
+        </section>
+
+        <section class="card content-card shadow-sm mb-4" aria-labelledby="education-title">
+          <div class="card-body p-4 p-md-5">
+            <p class="section-index mb-2">03 / ОПЫТ И УЧЁБА</p>
+            <h2 id="education-title" class="h3 fw-bold mb-3">Образование и проекты</h2>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0">
+                <caption class="visually-hidden">Периоды обучения и учебные проекты Аяна</caption>
+                <thead class="table-light">
+                  <tr><th scope="col">Период</th><th scope="col">Место / проект</th><th scope="col">Описание</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="text-nowrap">2023–2027</td><td>Университет</td><td>Информационные технологии</td></tr>
+                  <tr><td class="text-nowrap">2026</td><td>Курс Front-End</td><td>HTML, CSS, Bootstrap, Git</td></tr>
+                  <tr><td class="text-nowrap">2026</td><td>Сайт-резюме</td><td>Три страницы и адаптивная вёрстка</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
-          <div class="form-field">
-            <label for="sender-message">Сообщение <span aria-hidden="true">*</span></label>
-            <textarea id="sender-message" name="Сообщение" rows="5" placeholder="Напишите сообщение..." minlength="10" required></textarea>
+        </section>
+
+        <section id="contact-form" class="card content-card shadow-sm" aria-labelledby="contact-title">
+          <div class="card-body p-4 p-md-5">
+            <p class="section-index mb-2">04 / КОНТАКТ</p>
+            <h2 id="contact-title" class="h3 fw-bold mb-2">Написать сообщение</h2>
+            <p class="text-secondary mb-4">Это учебная форма: при отправке откроется почтовая программа.</p>
+            <form action="mailto:ayan.sadykov@example.com" method="post" enctype="text/plain">
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label fw-semibold" for="sender-name">Ваше имя</label>
+                  <input class="form-control" id="sender-name" name="Имя" type="text" autocomplete="name" minlength="2" placeholder="Как вас зовут?" required>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label fw-semibold" for="sender-email">Ваш email</label>
+                  <input class="form-control" id="sender-email" name="Email" type="email" autocomplete="email" placeholder="name@example.com" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label fw-semibold" for="message-topic">Тема сообщения</label>
+                  <select class="form-select" id="message-topic" name="Тема">
+                    <option value="Учебный проект">Учебный проект</option>
+                    <option value="Стажировка">Стажировка</option>
+                    <option value="Сотрудничество">Сотрудничество</option>
+                    <option value="Другое">Другое</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label fw-semibold" for="message-text">Сообщение</label>
+                  <textarea class="form-control" id="message-text" name="Сообщение" rows="4" minlength="10" placeholder="Напишите сообщение..." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-primary btn-lg px-4" type="submit">Подготовить письмо</button>
+                  <p class="form-hint small text-secondary mt-3 mb-0">Адрес example.com вымышленный. Без настоящего email и почтового клиента доставка письма не произойдёт.</p>
+                </div>
+              </div>
+            </form>
           </div>
-          <button type="submit" class="button button-primary">Подготовить письмо <span aria-hidden="true">↗</span></button>
-          <p class="form-note">Это учебный пример без сервера: кнопка открывает почтовую программу, а не отправляет данные автоматически. Адрес на домене example.com вымышленный. Для настоящей отправки нужен реальный адрес и настроенный почтовый клиент.</p>
-        </form>
-      </section>
+        </section>
+      </div>
+
+      <aside class="col-12 col-lg-4" aria-label="Дополнительная информация">
+        <section class="card content-card shadow-sm mb-4" aria-labelledby="details-title">
+          <div class="card-body p-4">
+            <h2 id="details-title" class="h5 fw-bold mb-3">Контакты</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item px-0">
+                <span class="d-block text-secondary small">Город</span>
+                <strong>Астана, Казахстан</strong>
+              </li>
+              <li class="list-group-item px-0">
+                <span class="d-block text-secondary small">Email</span>
+                <a class="text-break" href="mailto:ayan.sadykov@example.com">ayan.sadykov@example.com</a>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="card content-card shadow-sm mb-4" aria-labelledby="goals-title">
+          <div class="card-body p-4">
+            <h2 id="goals-title" class="h5 fw-bold mb-3">Мои цели</h2>
+            <ol class="list-group list-group-numbered list-group-flush goals-list">
+              <li class="list-group-item">Освоить JavaScript</li>
+              <li class="list-group-item">Создать портфолио</li>
+              <li class="list-group-item">Найти первую стажировку</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="card content-card shadow-sm mb-4" aria-labelledby="hobbies-title">
+          <div class="card-body p-4">
+            <h2 id="hobbies-title" class="h5 fw-bold mb-3">Хобби</h2>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge rounded-pill hobby-badge">Футбол</span>
+              <span class="badge rounded-pill hobby-badge">Путешествия</span>
+              <span class="badge rounded-pill hobby-badge">Книги о технологиях</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="next-profile p-4 rounded-4">
+          <p class="small mb-2">В проекте есть второе резюме</p>
+          <h2 class="h5 fw-bold mb-3">Алия Нурланова</h2>
+          <a href="aliya.html" class="btn btn-outline-light">Посмотреть резюме →</a>
+        </div>
+      </aside>
     </div>
 
-    <aside class="side-column" aria-label="Дополнительная информация">
-      <section class="sidebar-panel" aria-labelledby="details-heading">
-        <h2 id="details-heading">Контакты</h2>
-        <div class="detail"><span>Город</span><strong>Астана, Казахстан</strong></div>
-        <div class="detail"><span>Электронная почта</span><a href="mailto:ayan.sadykov@example.com">ayan.sadykov@example.com</a></div>
-      </section>
-      <section class="sidebar-panel" aria-labelledby="goals-heading">
-        <h2 id="goals-heading">Цели</h2>
-        <ol class="number-list">
-            <li>Освоить JavaScript.</li>
-            <li>Создать собственное портфолио.</li>
-            <li>Найти первую стажировку.</li>
-        </ol>
-      </section>
-      <section class="sidebar-panel" aria-labelledby="hobbies-heading">
-        <h2 id="hobbies-heading">Хобби</h2>
-        <ul class="hobby-list">
-            <li>Футбол</li>
-            <li>Путешествия</li>
-            <li>Книги о технологиях</li>
-        </ul>
-      </section>
-      <div class="more-profile">
-        <p>Хотите посмотреть другое резюме?</p>
-        <a href="aliya.html">Профиль: Алия <span aria-hidden="true">↗</span></a>
-      </div>
-    </aside>
-  </div>
-  <div class="back-link-bottom"><a href="index.html">← Вернуться на главную</a></div>
-</main>
-<footer class="site-footer">
-  <div class="container footer-content">
-    <p>Учебный проект • HTML + CSS • 2026</p>
-    <p>Персонажи, биографии и портреты вымышлены.</p>
-  </div>
-</footer>
+    <div class="mt-4 mt-lg-5">
+      <a href="index.html" class="btn btn-outline-secondary">← Вернуться на главную</a>
+    </div>
+  </main>
+
+  <footer class="footer-bar py-4 mt-5">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between gap-1 small">
+      <span>Учебный проект · HTML + Bootstrap · 2026</span>
+      <span>Персонажи и портреты вымышлены</span>
+    </div>
+  </footer>
+
+  <!-- Bundle нужен для адаптивного navbar (меню-бургер) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+          crossorigin="anonymous"></script>
 </body>
 </html>
