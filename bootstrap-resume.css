@@ -1,94 +1,35 @@
-/* Отдельные стили только для страницы Аяна на Bootstrap.
-   Общий style.css проекта не изменяем: страница Алии остаётся прежней. */
-:root {
-  --ink: #18243b;
-  --navy: #0f1e38;
-  --blue: #2b68c8;
-  --muted: #64748b;
-  --page: #f4f7fc;
-  --line: #e4eaf2;
+/* Небольшие дополнения к Bootstrap только для резюме Аяна. */
+body {
+  background-color: #f8f9fa;
+  color: #333;
+  font-family: Arial, sans-serif;
 }
 
-html { scroll-behavior: smooth; }
-body { background: var(--page); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
-a { color: var(--blue); }
-a:hover { color: #134f9c; }
-
-/* Навигация */
-.site-navbar { background-color: var(--navy); min-height: 74px; }
-.navbar-brand { font-size: 1.55rem; letter-spacing: -0.04em; }
-.brand-dot { color: #83b3ff; }
-.site-navbar .nav-link { color: #c3d0e5; font-weight: 600; padding: .65rem 1rem; }
-.site-navbar .nav-link:hover, .site-navbar .nav-link.active { color: #fff; }
-.site-navbar .nav-link.active { background: rgba(255,255,255,.13); border-radius: 10px; }
-.breadcrumb-item a { text-decoration: none; }
-.breadcrumb-item.active { color: var(--muted); }
-
-/* Первый экран */
-.hero-card {
-  overflow: hidden;
-  border-radius: 24px;
-  background: radial-gradient(circle at 10% 0%, #274b83 0%, transparent 47%), linear-gradient(120deg, #132a50, #10203c 75%);
-  color: white;
-  box-shadow: 0 14px 44px rgba(19, 42, 80, .15);
-}
-.hero-kicker { color: #bad3fa; letter-spacing: .06em; }
-.hero-period { color: #8dbbff; }
-.hero-role { color: #e5eefb; }
-.hero-description { max-width: 34rem; color: #cad8ec; line-height: 1.75; }
-.hero-card .btn { border-radius: 12px; font-weight: 650; font-size: .94rem; }
-.hero-card .btn-outline-light:hover { color: var(--navy); }
-.portrait-column { align-self: stretch; }
-.portrait-wrap { height: 100%; min-height: 300px; position: relative; }
-.hero-portrait { object-fit: cover; object-position: center 20%; height: 100%; min-height: 300px; display: block; }
-.portrait-caption {
-  position: absolute; bottom: 12px; left: 12px; right: 12px;
-  border-radius: 8px; padding: 6px 10px; background: rgba(15, 30, 56, .76);
-  color: #e6edf9; font-size: .72rem; text-align: center;
+.resume-container {
+  max-width: 1050px;
 }
 
-/* Стандартные компоненты Bootstrap с персональными акцентами */
-.content-card, .skill-card { border-radius: 18px; border: 1px solid var(--line); background-color: #fff; }
-.content-card p { line-height: 1.7; }
-.content-card .card-body > p:last-child { margin-bottom: 0; }
-.section-index { font-size: .73rem; font-weight: 800; letter-spacing: .13em; color: var(--blue); }
-.section-heading { min-height: 50px; }
-.skill-card { transition: transform .2s ease, box-shadow .2s ease; }
-.skill-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(23, 54, 99, .12) !important; }
-.skill-number { font-weight: 800; color: #80a7dc; font-size: .88rem; letter-spacing: .08em; }
-.skill-badge { color: #235b9c; background-color: #eaf2ff; border: 1px solid #d7e5fa; }
-.hobby-badge { background: #edf3fd; color: #325e9b; font-weight: 650; padding: .7em 1em; }
-.list-group-item { border-color: var(--line); }
-.goals-list .list-group-item { padding: .85rem 0; }
-.table th { color: var(--navy); font-size: .91rem; }
-.table td { font-size: .92rem; }
-.table-responsive { border-radius: 12px; }
-.form-control, .form-select { border-radius: 10px; padding: .72rem .85rem; border-color: #cbd6e7; }
-.form-control:focus, .form-select:focus { border-color: #78a5e8; box-shadow: 0 0 0 .2rem rgba(43, 104, 200, .12); }
-.btn-primary { background-color: var(--blue); border-color: var(--blue); }
-.btn-primary:hover { background-color: #2057af; border-color: #2057af; }
-.next-profile { background: var(--navy); color: #fff; }
-.next-profile p { color: #bcc9dd; }
-.next-profile .btn { border-radius: 10px; }
-.footer-bar { background-color: #e9eef7; color: #586b86; }
-
-/* Дополнительная отделка только на узких экранах. Основные перестроения
-   колонок уже выполняются классами Bootstrap col-12/col-md-*/
-@media (max-width: 767.98px) {
-  .hero-card { border-radius: 18px; }
-  .hero-portrait { max-height: 330px; min-height: 260px; }
-  .portrait-wrap { min-height: 260px; }
-  .site-navbar .nav-link.active { background: none; }
+.resume-photo {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
 }
+
+.card {
+  border-color: #ddd;
+  border-radius: 8px;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
 @media (max-width: 575.98px) {
-  .hero-card .display-5 { font-size: 2.3rem; }
-  .hero-card .btn { width: 100%; }
-  .section-heading { align-items: flex-start !important; }
-  .content-card .card-body { padding: 1.35rem !important; }
-  .table { min-width: 510px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .skill-card { transition: none; }
-  .skill-card:hover { transform: none; }
+  .resume-photo {
+    width: 145px;
+    height: 145px;
+  }
 }
